@@ -1,3 +1,3 @@
 Welcome to the impel wiki!
 
-Test issue reference, #2
+Test issue reference, [#2]
